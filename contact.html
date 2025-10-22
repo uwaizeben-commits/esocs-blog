@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BenOver's Blog</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <nav class="bg-white shadow">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="#" class="text-lg font-semibold text-gray-800 hover:text-blue-400">BenOver's Blog</a>
+            <a href="https://mail.google.com/mail/"><p class="text-lg font-semibold text-blue-400 hover:text-green-200">uwaizeben@gmail.com</p></a>
+            <div class="flex justify-space between items-center hover:bg-blue-100">
+                <a href="https://web.facebook.com/?_rdc=1&_rdr#"><img src ="fb logo.png" class="w-5 h-5" alt=""></a>
+                <a href="http://wa.me/"><img src ="whatsap logo.jfif" class="w-8 h-8" alt=""></a>
+            </div>
+            <ul class="flex space-x-4">
+                 <li><a href="index.html" class="text-gray-800 hover:text-blue-600 font-bold">Home</a></li>
+                <li><a href="about.html" class="text-gray-800 hover:text-blue-600 font-bold">About</a></li>
+                <li><a href="contact.html" class="text-gray-800 hover:text-blue-600 font-bold">Contact</a></li>
+            </ul>
+        </div>
+  </nav>
+
+  <div class="max-w-md mx-auto mx-auto bg-gray-800 text-white py-10 px-10 mt-20">
+     <h2 class="text-2xl font-bold text-white-500 mb-4 text-center">Send Us a Message</h2>
+        <form class="space-y-4 w-full">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-white-700">Name</label>
+                    <input type="text" id="name" name="name" required class="mt-1 block w-full border-black-300 rounded-md py-2 px-3 focus:ring-red-500 focus:border-red-500 sm:text-sm placeholder-black-700 text-black" placeholder="Your Name">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-white-700">Email</label>
+                    <input type="email" id="email" name="email" required class="mt-1 block w-full border-gray-300 rounded-md py-2 px-3 focus:ring-red-500 focus:border-red-500 sm:text-sm placeholder-gray-400 text-black" placeholder="you@email.com">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text- white-700">Message</label>
+                    <textarea id="message" name="message" rows="4" required class="mt-1 block w-full border-gray-300 rounded-md py-2 px-3 focus:ring-red-500 focus:border-red-500 sm:text-sm placeholder-gray-400 text-black" placeholder="Type your message..."></textarea>
+                </div>
+                <div class="pt-2 text-center">
+                    <button type="submit" class="px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-600 uppercase tracking-wider">Send Message</button>
+                </div>
+      </form>
+  </div>
+
+  <div class="text-center py-8 px-10 border-t border-gray-700 mt-8">
+              <p class="text-black-300">&copy; 2025 Benedict's Store. All rights reserved.</p>
+  </div>
+
+</body>
+</html>
